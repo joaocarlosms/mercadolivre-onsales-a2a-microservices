@@ -1,0 +1,46 @@
+server:
+  port: 10002
+
+agent:
+  # URL publica deste agente, publicada no Agent Card (troque ao fazer deploy)
+  public-url: ${AGENT_PUBLIC_URL:http://localhost:${server.port}}
+  auth:
+    # Segredo compartilhado com o orquestrador. So chamadas A2A com
+    # "Authorization: Bearer <token>" sao aceitas; sem ele o agente nao sobe.
+    token: ${A2A_SHARED_TOKEN}
+
+spring:
+  application:
+    name: trends-agent
+  ai:
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        options:
+          model: ${ANTHROPIC_MODEL:claude-sonnet-5-5}
+          max-tokens: 4096
+    a2a:
+      server:
+        enabled: true
+    mcp:
+      client:
+        name: trends-agent
+        request-timeout: 30s
+        streamable-http:
+          connections:
+            mercadolivre:
+              url: ${ML_MCP_URL:http://localhost:8090}
+              endpoint: /mcp
+
+# Configuracao do servidor A2A (SDK a2a-java)
+a2a:
+  authorization:
+    # Desligado de proposito: quem autentica as chamadas e o filtro HTTP de token
+    # compartilhado (modulo agent-security), antes de a requisicao chegar ao SDK. O
+    # TaskAuthorizationProvider do SDK nao funciona com o spring-ai-a2a 0.4.0.
+    required: false
+  blocking:
+    agent:
+      timeout:
+        # agentes com LLM + varias chamadas de tools passam facil dos 30s padrao
+        seconds: 180

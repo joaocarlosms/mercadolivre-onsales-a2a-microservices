@@ -1,0 +1,21 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: mercadolivre-mcp-server
+  ai:
+    mcp:
+      server:
+        name: mercadolivre-mcp-server
+        version: 1.0.0
+        protocol: STREAMABLE
+        instructions: >
+          Ferramentas de leitura do catalogo do Mercado Livre: busca de produtos, detalhes,
+          ofertas concorrentes por produto, tendencias de busca e mais vendidos por categoria.
+
+mercadolivre:
+  api-base-url: https://api.mercadolibre.com
+  site-id: MLB
+  # Access token OAuth da sua aplicacao em https://developers.mercadolivre.com.br
+  access-token: ${ML_ACCESS_TOKEN:}

@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: orchestrator
+  ai:
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        options:
+          model: ${ANTHROPIC_MODEL:claude-sonnet-5-5}
+          max-tokens: 4096
+
+orchestrator:
+  # Microagentes A2A gerenciados. O Agent Card de cada um e lido em
+  # <url>/.well-known/agent-card.json
+  agent-urls:
+    - ${PRICE_AGENT_URL:http://localhost:10001}
+    - ${TRENDS_AGENT_URL:http://localhost:10002}
+    - ${INSIGHTS_AGENT_URL:http://localhost:10003}
+  request-timeout: 180s
+  # Segredo compartilhado com os agentes, enviado como "Authorization: Bearer <token>"
+  shared-token: ${A2A_SHARED_TOKEN}
