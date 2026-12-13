@@ -19,3 +19,6 @@ mercadolivre:
   site-id: MLB
   # Access token OAuth da sua aplicacao em https://developers.mercadolivre.com.br
   access-token: ${ML_ACCESS_TOKEN:}
+  # true = responde com um catalogo ficticio (resources/mock/catalog.json) em vez de chamar
+  # o Mercado Livre. So para testes locais sem access token.
+  mock: ${ML_MOCK:false}

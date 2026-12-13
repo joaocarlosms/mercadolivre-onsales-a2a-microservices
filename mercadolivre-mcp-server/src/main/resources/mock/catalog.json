@@ -1,0 +1,950 @@
+{
+  "categories": [
+    {
+      "category_id": "MLB196208",
+      "category_name": "Fones",
+      "domain_id": "MLB-HEADPHONES",
+      "domain_name": "Fones de ouvido",
+      "keywords": [
+        "fone",
+        "headphone",
+        "headset",
+        "bluetooth",
+        "audio",
+        "ouvido"
+      ],
+      "trends": [
+        {
+          "keyword": "fone bluetooth cancelamento de ruido",
+          "url": "https://lista.mercadolivre.com.br/fone-bluetooth-cancelamento-de-ruido"
+        },
+        {
+          "keyword": "jbl tune 520bt",
+          "url": "https://lista.mercadolivre.com.br/jbl-tune-520bt"
+        },
+        {
+          "keyword": "fone qcy h3",
+          "url": "https://lista.mercadolivre.com.br/fone-qcy-h3"
+        },
+        {
+          "keyword": "headphone sony",
+          "url": "https://lista.mercadolivre.com.br/headphone-sony"
+        },
+        {
+          "keyword": "fone edifier w820nb",
+          "url": "https://lista.mercadolivre.com.br/fone-edifier-w820nb"
+        }
+      ],
+      "best_sellers": [
+        "MLB900004",
+        "MLB900001",
+        "MLB900003",
+        "MLB900002"
+      ]
+    },
+    {
+      "category_id": "MLB1055",
+      "category_name": "Celulares e Smartphones",
+      "domain_id": "MLB-CELLPHONES",
+      "domain_name": "Celulares e smartphones",
+      "keywords": [
+        "celular",
+        "smartphone",
+        "telefone",
+        "android",
+        "iphone",
+        "5g"
+      ],
+      "trends": [
+        {
+          "keyword": "galaxy s24 fe",
+          "url": "https://lista.mercadolivre.com.br/galaxy-s24-fe"
+        },
+        {
+          "keyword": "moto g85",
+          "url": "https://lista.mercadolivre.com.br/moto-g85"
+        },
+        {
+          "keyword": "iphone 15",
+          "url": "https://lista.mercadolivre.com.br/iphone-15"
+        },
+        {
+          "keyword": "celular 256gb 5g",
+          "url": "https://lista.mercadolivre.com.br/celular-256gb-5g"
+        }
+      ],
+      "best_sellers": [
+        "MLB900012",
+        "MLB900011",
+        "MLB900013"
+      ]
+    },
+    {
+      "category_id": "MLB1652",
+      "category_name": "Notebooks",
+      "domain_id": "MLB-NOTEBOOKS",
+      "domain_name": "Notebooks",
+      "keywords": [
+        "notebook",
+        "laptop",
+        "computador",
+        "portatil"
+      ],
+      "trends": [
+        {
+          "keyword": "notebook ryzen 5",
+          "url": "https://lista.mercadolivre.com.br/notebook-ryzen-5"
+        },
+        {
+          "keyword": "notebook i5 16gb",
+          "url": "https://lista.mercadolivre.com.br/notebook-i5-16gb"
+        },
+        {
+          "keyword": "acer aspire 5",
+          "url": "https://lista.mercadolivre.com.br/acer-aspire-5"
+        },
+        {
+          "keyword": "lenovo ideapad 1",
+          "url": "https://lista.mercadolivre.com.br/lenovo-ideapad-1"
+        }
+      ],
+      "best_sellers": [
+        "MLB900021",
+        "MLB900022"
+      ]
+    }
+  ],
+  "general_trends": [
+    {
+      "keyword": "galaxy s24 fe",
+      "url": "https://lista.mercadolivre.com.br/galaxy-s24-fe"
+    },
+    {
+      "keyword": "fone bluetooth cancelamento de ruido",
+      "url": "https://lista.mercadolivre.com.br/fone-bluetooth-cancelamento-de-ruido"
+    },
+    {
+      "keyword": "notebook i5 16gb",
+      "url": "https://lista.mercadolivre.com.br/notebook-i5-16gb"
+    },
+    {
+      "keyword": "moto g85",
+      "url": "https://lista.mercadolivre.com.br/moto-g85"
+    },
+    {
+      "keyword": "jbl tune 520bt",
+      "url": "https://lista.mercadolivre.com.br/jbl-tune-520bt"
+    },
+    {
+      "keyword": "iphone 15",
+      "url": "https://lista.mercadolivre.com.br/iphone-15"
+    }
+  ],
+  "products": [
+    {
+      "id": "MLB900001",
+      "name": "Fone de Ouvido Bluetooth JBL Tune 520BT Preto",
+      "family_name": "JBL Tune 520BT",
+      "domain_id": "MLB-HEADPHONES",
+      "category_id": "MLB196208",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900001",
+      "short_description": {
+        "content": "Headphone on-ear sem fio com som JBL Pure Bass e ate 57 horas de bateria."
+      },
+      "main_features": [
+        {
+          "text": "Ate 57 horas de bateria"
+        },
+        {
+          "text": "Carga rapida: 5 min = 3 horas"
+        },
+        {
+          "text": "Conexao multiponto"
+        },
+        {
+          "text": "Som JBL Pure Bass"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "JBL"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Tune 520BT"
+        },
+        {
+          "name": "Cor",
+          "value_name": "Preto"
+        },
+        {
+          "name": "Formato",
+          "value_name": "On-ear"
+        },
+        {
+          "name": "Bluetooth",
+          "value_name": "5.3"
+        },
+        {
+          "name": "Duracao da bateria",
+          "value_name": "57 h"
+        },
+        {
+          "name": "Cancelamento de ruido",
+          "value_name": "Nao"
+        },
+        {
+          "name": "Peso",
+          "value_name": "157 g"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000001",
+          "seller_id": 70001,
+          "price": 219.9,
+          "original_price": 349.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1001
+        },
+        {
+          "item_id": "MLB5100000002",
+          "seller_id": 70002,
+          "price": 229.0,
+          "original_price": 349.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        },
+        {
+          "item_id": "MLB5100000003",
+          "seller_id": 70003,
+          "price": 249.9,
+          "original_price": null,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900002",
+      "name": "Fone de Ouvido Bluetooth Sony WH-CH520 Preto",
+      "family_name": "Sony WH-CH520",
+      "domain_id": "MLB-HEADPHONES",
+      "category_id": "MLB196208",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900002",
+      "short_description": {
+        "content": "Headphone on-ear sem fio com DSEE e ate 50 horas de bateria."
+      },
+      "main_features": [
+        {
+          "text": "Ate 50 horas de bateria"
+        },
+        {
+          "text": "Tecnologia DSEE"
+        },
+        {
+          "text": "Equalizador pelo app"
+        },
+        {
+          "text": "Conexao multiponto"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Sony"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "WH-CH520"
+        },
+        {
+          "name": "Cor",
+          "value_name": "Preto"
+        },
+        {
+          "name": "Formato",
+          "value_name": "On-ear"
+        },
+        {
+          "name": "Bluetooth",
+          "value_name": "5.2"
+        },
+        {
+          "name": "Duracao da bateria",
+          "value_name": "50 h"
+        },
+        {
+          "name": "Cancelamento de ruido",
+          "value_name": "Nao"
+        },
+        {
+          "name": "Peso",
+          "value_name": "147 g"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000011",
+          "seller_id": 70004,
+          "price": 259.0,
+          "original_price": 399.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1002
+        },
+        {
+          "item_id": "MLB5100000012",
+          "seller_id": 70002,
+          "price": 274.9,
+          "original_price": 399.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900003",
+      "name": "Fone de Ouvido Bluetooth Edifier W820NB Plus Cinza",
+      "family_name": "Edifier W820NB Plus",
+      "domain_id": "MLB-HEADPHONES",
+      "category_id": "MLB196208",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900003",
+      "short_description": {
+        "content": "Headphone over-ear com cancelamento ativo de ruido hibrido e audio Hi-Res."
+      },
+      "main_features": [
+        {
+          "text": "Cancelamento ativo de ruido de ate 43 dB"
+        },
+        {
+          "text": "Hi-Res Audio com LDAC"
+        },
+        {
+          "text": "Ate 49 horas de bateria"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Edifier"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "W820NB Plus"
+        },
+        {
+          "name": "Cor",
+          "value_name": "Cinza"
+        },
+        {
+          "name": "Formato",
+          "value_name": "Over-ear"
+        },
+        {
+          "name": "Bluetooth",
+          "value_name": "5.2"
+        },
+        {
+          "name": "Duracao da bateria",
+          "value_name": "49 h"
+        },
+        {
+          "name": "Cancelamento de ruido",
+          "value_name": "Sim"
+        },
+        {
+          "name": "Peso",
+          "value_name": "220 g"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000021",
+          "seller_id": 70005,
+          "price": 329.0,
+          "original_price": 449.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1003
+        },
+        {
+          "item_id": "MLB5100000022",
+          "seller_id": 70003,
+          "price": 345.0,
+          "original_price": 449.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900004",
+      "name": "Fone de Ouvido Bluetooth QCY H3 ANC Branco",
+      "family_name": "QCY H3",
+      "domain_id": "MLB-HEADPHONES",
+      "category_id": "MLB196208",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900004",
+      "short_description": {
+        "content": "Headphone over-ear de entrada com cancelamento de ruido e 60 horas de bateria."
+      },
+      "main_features": [
+        {
+          "text": "Cancelamento ativo de ruido"
+        },
+        {
+          "text": "Ate 60 horas de bateria"
+        },
+        {
+          "text": "Modo jogo de baixa latencia"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "QCY"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "H3"
+        },
+        {
+          "name": "Cor",
+          "value_name": "Branco"
+        },
+        {
+          "name": "Formato",
+          "value_name": "Over-ear"
+        },
+        {
+          "name": "Bluetooth",
+          "value_name": "5.4"
+        },
+        {
+          "name": "Duracao da bateria",
+          "value_name": "60 h"
+        },
+        {
+          "name": "Cancelamento de ruido",
+          "value_name": "Sim"
+        },
+        {
+          "name": "Peso",
+          "value_name": "240 g"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000031",
+          "seller_id": 70006,
+          "price": 159.9,
+          "original_price": 239.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        },
+        {
+          "item_id": "MLB5100000032",
+          "seller_id": 70007,
+          "price": 169.0,
+          "original_price": null,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900011",
+      "name": "Samsung Galaxy S24 FE 5G 256 GB Grafite 8 GB RAM",
+      "family_name": "Samsung Galaxy S24 FE",
+      "domain_id": "MLB-CELLPHONES",
+      "category_id": "MLB1055",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900011",
+      "short_description": {
+        "content": "Smartphone com Galaxy AI, tela Dynamic AMOLED 2X de 6,7 polegadas e camera tripla de 50 MP."
+      },
+      "main_features": [
+        {
+          "text": "Galaxy AI"
+        },
+        {
+          "text": "Tela de 6,7\" 120 Hz"
+        },
+        {
+          "text": "Camera tripla de 50 MP"
+        },
+        {
+          "text": "Bateria de 4700 mAh"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Samsung"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Galaxy S24 FE"
+        },
+        {
+          "name": "Cor",
+          "value_name": "Grafite"
+        },
+        {
+          "name": "Memoria interna",
+          "value_name": "256 GB"
+        },
+        {
+          "name": "Memoria RAM",
+          "value_name": "8 GB"
+        },
+        {
+          "name": "Tamanho da tela",
+          "value_name": "6,7\""
+        },
+        {
+          "name": "Camera traseira principal",
+          "value_name": "50 Mpx"
+        },
+        {
+          "name": "Bateria",
+          "value_name": "4700 mAh"
+        },
+        {
+          "name": "Processador",
+          "value_name": "Exynos 2400e"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000041",
+          "seller_id": 70008,
+          "price": 2799.0,
+          "original_price": 4499.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1004
+        },
+        {
+          "item_id": "MLB5100000042",
+          "seller_id": 70009,
+          "price": 2849.9,
+          "original_price": 4499.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        },
+        {
+          "item_id": "MLB5100000043",
+          "seller_id": 70010,
+          "price": 2990.0,
+          "original_price": null,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900012",
+      "name": "Motorola Moto G85 5G 256 GB Azul 8 GB RAM",
+      "family_name": "Motorola Moto G85",
+      "domain_id": "MLB-CELLPHONES",
+      "category_id": "MLB1055",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900012",
+      "short_description": {
+        "content": "Smartphone intermediario com tela pOLED curva de 6,7 polegadas e camera de 50 MP com OIS."
+      },
+      "main_features": [
+        {
+          "text": "Tela pOLED curva 120 Hz"
+        },
+        {
+          "text": "Camera de 50 MP com OIS"
+        },
+        {
+          "text": "Bateria de 5000 mAh"
+        },
+        {
+          "text": "Carregamento TurboPower 33 W"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Motorola"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Moto G85"
+        },
+        {
+          "name": "Cor",
+          "value_name": "Azul"
+        },
+        {
+          "name": "Memoria interna",
+          "value_name": "256 GB"
+        },
+        {
+          "name": "Memoria RAM",
+          "value_name": "8 GB"
+        },
+        {
+          "name": "Tamanho da tela",
+          "value_name": "6,7\""
+        },
+        {
+          "name": "Camera traseira principal",
+          "value_name": "50 Mpx"
+        },
+        {
+          "name": "Bateria",
+          "value_name": "5000 mAh"
+        },
+        {
+          "name": "Processador",
+          "value_name": "Snapdragon 6s Gen 3"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000051",
+          "seller_id": 70011,
+          "price": 1499.0,
+          "original_price": 1999.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1005
+        },
+        {
+          "item_id": "MLB5100000052",
+          "seller_id": 70009,
+          "price": 1549.0,
+          "original_price": 1999.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900013",
+      "name": "Apple iPhone 15 128 GB Preto",
+      "family_name": "Apple iPhone 15",
+      "domain_id": "MLB-CELLPHONES",
+      "category_id": "MLB1055",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900013",
+      "short_description": {
+        "content": "iPhone com Dynamic Island, camera principal de 48 MP e conector USB-C."
+      },
+      "main_features": [
+        {
+          "text": "Dynamic Island"
+        },
+        {
+          "text": "Camera principal de 48 MP"
+        },
+        {
+          "text": "Chip A16 Bionic"
+        },
+        {
+          "text": "USB-C"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Apple"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "iPhone 15"
+        },
+        {
+          "name": "Cor",
+          "value_name": "Preto"
+        },
+        {
+          "name": "Memoria interna",
+          "value_name": "128 GB"
+        },
+        {
+          "name": "Memoria RAM",
+          "value_name": "6 GB"
+        },
+        {
+          "name": "Tamanho da tela",
+          "value_name": "6,1\""
+        },
+        {
+          "name": "Camera traseira principal",
+          "value_name": "48 Mpx"
+        },
+        {
+          "name": "Processador",
+          "value_name": "A16 Bionic"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000061",
+          "seller_id": 70012,
+          "price": 4299.0,
+          "original_price": 5499.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1006
+        },
+        {
+          "item_id": "MLB5100000062",
+          "seller_id": 70010,
+          "price": 4389.0,
+          "original_price": 5499.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900021",
+      "name": "Notebook Lenovo IdeaPad 1 15,6\" Ryzen 5 8 GB 256 GB SSD",
+      "family_name": "Lenovo IdeaPad 1",
+      "domain_id": "MLB-NOTEBOOKS",
+      "category_id": "MLB1652",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900021",
+      "short_description": {
+        "content": "Notebook para estudo e trabalho com Ryzen 5 e SSD de 256 GB."
+      },
+      "main_features": [
+        {
+          "text": "AMD Ryzen 5 7520U"
+        },
+        {
+          "text": "Tela Full HD antirreflexo de 15,6\""
+        },
+        {
+          "text": "SSD de 256 GB"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Lenovo"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "IdeaPad 1 15AMN7"
+        },
+        {
+          "name": "Processador",
+          "value_name": "AMD Ryzen 5 7520U"
+        },
+        {
+          "name": "Memoria RAM",
+          "value_name": "8 GB"
+        },
+        {
+          "name": "Armazenamento",
+          "value_name": "256 GB SSD"
+        },
+        {
+          "name": "Tamanho da tela",
+          "value_name": "15,6\""
+        },
+        {
+          "name": "Sistema operacional",
+          "value_name": "Windows 11"
+        },
+        {
+          "name": "Peso",
+          "value_name": "1,58 kg"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000071",
+          "seller_id": 70013,
+          "price": 2399.0,
+          "original_price": 3199.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1007
+        },
+        {
+          "item_id": "MLB5100000072",
+          "seller_id": 70014,
+          "price": 2459.0,
+          "original_price": 3199.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900022",
+      "name": "Notebook Acer Aspire 5 15,6\" Core i5 16 GB 512 GB SSD",
+      "family_name": "Acer Aspire 5",
+      "domain_id": "MLB-NOTEBOOKS",
+      "category_id": "MLB1652",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900022",
+      "short_description": {
+        "content": "Notebook com Intel Core i5 de 13a geracao, 16 GB de RAM e SSD de 512 GB."
+      },
+      "main_features": [
+        {
+          "text": "Intel Core i5-13420H"
+        },
+        {
+          "text": "16 GB de RAM expansivel"
+        },
+        {
+          "text": "SSD NVMe de 512 GB"
+        },
+        {
+          "text": "Teclado numerico"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Acer"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Aspire 5 A515-57"
+        },
+        {
+          "name": "Processador",
+          "value_name": "Intel Core i5-13420H"
+        },
+        {
+          "name": "Memoria RAM",
+          "value_name": "16 GB"
+        },
+        {
+          "name": "Armazenamento",
+          "value_name": "512 GB SSD"
+        },
+        {
+          "name": "Tamanho da tela",
+          "value_name": "15,6\""
+        },
+        {
+          "name": "Sistema operacional",
+          "value_name": "Windows 11"
+        },
+        {
+          "name": "Peso",
+          "value_name": "1,7 kg"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000081",
+          "seller_id": 70015,
+          "price": 3299.0,
+          "original_price": 4299.0,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 12 meses",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1008
+        },
+        {
+          "item_id": "MLB5100000082",
+          "seller_id": 70014,
+          "price": 3410.0,
+          "original_price": null,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": false
+          }
+        }
+      ]
+    }
+  ]
+}

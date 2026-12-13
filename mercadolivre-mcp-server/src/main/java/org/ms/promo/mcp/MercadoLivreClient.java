@@ -12,6 +12,7 @@ import org.springframework.http.HttpHeaders;
 import org.springframework.stereotype.Component;
 import org.springframework.web.client.RestClient;
 import org.springframework.web.client.RestClientResponseException;
+import org.springframework.web.util.DefaultUriBuilderFactory;
 import org.springframework.web.util.UriBuilder;
 
 /**
@@ -27,13 +28,20 @@ public class MercadoLivreClient {
 
     private final MercadoLivreProperties properties;
 
+    /** Catalogo ficticio; so existe quando mercadolivre.mock=true. */
+    private final MockCatalog mockCatalog;
+
     public MercadoLivreClient(MercadoLivreProperties properties) {
         this.properties = properties;
+        this.mockCatalog = properties.mock() ? new MockCatalog() : null;
+        if (properties.mock()) {
+            log.warn("ML_MOCK=true: respondendo com o catalogo FICTICIO de mock/catalog.json, sem chamar o Mercado Livre.");
+        }
         RestClient.Builder builder = RestClient.builder().baseUrl(properties.apiBaseUrl());
         if (properties.hasToken()) {
             builder.defaultHeader(HttpHeaders.AUTHORIZATION, "Bearer " + properties.accessToken());
         }
-        else {
+        else if (!properties.mock()) {
             log.warn("ML_ACCESS_TOKEN nao definido: a maioria dos endpoints do Mercado Livre respondera 401/403.");
         }
         this.restClient = builder.build();
@@ -44,6 +52,9 @@ public class MercadoLivreClient {
     }
 
     public JsonNode get(Function<UriBuilder, java.net.URI> uri) {
+        if (this.mockCatalog != null) {
+            return this.mockCatalog.respond(uri.apply(new DefaultUriBuilderFactory().builder()));
+        }
         try {
             JsonNode body = this.restClient.get().uri(uri).retrieve().body(JsonNode.class);
             return body != null ? body : JsonNodeFactory.instance.objectNode();

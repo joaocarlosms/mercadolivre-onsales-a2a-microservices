@@ -5,12 +5,13 @@ spring:
   application:
     name: orchestrator
   ai:
-    anthropic:
-      api-key: ${ANTHROPIC_API_KEY}
-      chat:
-        options:
-          model: ${ANTHROPIC_MODEL:claude-sonnet-5-5}
-          max-tokens: 4096
+    google:
+      genai:
+        # Gemini Developer API (chave do Google AI Studio)
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          model: ${GEMINI_MODEL:gemini-3.6-flash}
+          max-output-tokens: 8192
 
 orchestrator:
   # Microagentes A2A gerenciados. O Agent Card de cada um e lido em

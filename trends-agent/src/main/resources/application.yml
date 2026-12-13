@@ -13,12 +13,13 @@ spring:
   application:
     name: trends-agent
   ai:
-    anthropic:
-      api-key: ${ANTHROPIC_API_KEY}
-      chat:
-        options:
-          model: ${ANTHROPIC_MODEL:claude-sonnet-5-5}
-          max-tokens: 4096
+    google:
+      genai:
+        # Gemini Developer API (chave do Google AI Studio)
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          model: ${GEMINI_MODEL:gemini-3.6-flash}
+          max-output-tokens: 8192
     a2a:
       server:
         enabled: true

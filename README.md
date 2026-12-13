@@ -36,7 +36,7 @@ Tools MCP: `ml_descobrir_categoria`, `ml_buscar_produtos`, `ml_detalhar_produto`
 ## Pré-requisitos
 
 - Java 21 e Maven 3.8+
-- `ANTHROPIC_API_KEY` — usada pelo orquestrador e pelos três agentes
+- `GEMINI_API_KEY` — chave do Gemini (Google AI Studio), usada pelo orquestrador e pelos três agentes
 - `A2A_SHARED_TOKEN` — segredo compartilhado entre o orquestrador e os agentes (mesmo valor em todos);
   sem ele nem os agentes nem o orquestrador sobem
 - `ML_ACCESS_TOKEN` — access token OAuth de uma aplicação criada em
@@ -48,7 +48,7 @@ Tools MCP: `ml_descobrir_categoria`, `ml_buscar_produtos`, `ml_detalhar_produto`
 ```bash
 mvn -DskipTests package
 
-export ANTHROPIC_API_KEY=...
+export GEMINI_API_KEY=...
 export ML_ACCESS_TOKEN=...
 export A2A_SHARED_TOKEN=$(openssl rand -hex 32)   # mesmo valor para agentes e orquestrador
 
@@ -82,7 +82,8 @@ curl -s localhost:10001/.well-known/agent-card.json
 
 | Variável | Padrão | Onde |
 |---|---|---|
-| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | orquestrador e agentes |
+| `GEMINI_MODEL` | `gemini-3.6-flash` | orquestrador e agentes |
+| `ML_MOCK` | `false` | servidor MCP: `true` responde com um catálogo fictício (`mock/catalog.json`), sem chamar o Mercado Livre nem exigir `ML_ACCESS_TOKEN` |
 | `ML_MCP_URL` | `http://localhost:8090` | agentes |
 | `AGENT_PUBLIC_URL` | `http://localhost:<porta>` | agentes (URL publicada no Agent Card) |
 | `PRICE_AGENT_URL`, `TRENDS_AGENT_URL`, `INSIGHTS_AGENT_URL` | `http://localhost:1000x` | orquestrador |
