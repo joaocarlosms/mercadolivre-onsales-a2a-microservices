@@ -112,12 +112,61 @@
         "MLB900021",
         "MLB900022"
       ]
+    },
+    {
+      "category_id": "MLB23332",
+      "category_name": "Tênis",
+      "domain_id": "MLB-SNEAKERS",
+      "domain_name": "Tênis",
+      "keywords": [
+        "tenis",
+        "calcado",
+        "corrida",
+        "running",
+        "sneaker",
+        "caminhada",
+        "esportivo"
+      ],
+      "trends": [
+        {
+          "keyword": "tenis de corrida masculino",
+          "url": "https://lista.mercadolivre.com.br/tenis-de-corrida-masculino"
+        },
+        {
+          "keyword": "olympikus corre 3",
+          "url": "https://lista.mercadolivre.com.br/olympikus-corre-3"
+        },
+        {
+          "keyword": "asics gel nimbus 26",
+          "url": "https://lista.mercadolivre.com.br/asics-gel-nimbus-26"
+        },
+        {
+          "keyword": "tenis para pisada pronada",
+          "url": "https://lista.mercadolivre.com.br/tenis-para-pisada-pronada"
+        },
+        {
+          "keyword": "mizuno wave rider 27",
+          "url": "https://lista.mercadolivre.com.br/mizuno-wave-rider-27"
+        }
+      ],
+      "best_sellers": [
+        "MLB900032",
+        "MLB900031",
+        "MLB900033",
+        "MLB900034",
+        "MLB900036",
+        "MLB900035"
+      ]
     }
   ],
   "general_trends": [
     {
       "keyword": "galaxy s24 fe",
       "url": "https://lista.mercadolivre.com.br/galaxy-s24-fe"
+    },
+    {
+      "keyword": "tenis de corrida masculino",
+      "url": "https://lista.mercadolivre.com.br/tenis-de-corrida-masculino"
     },
     {
       "keyword": "fone bluetooth cancelamento de ruido",
@@ -942,6 +991,627 @@
           "warranty": "Garantia do vendedor: 90 dias",
           "shipping": {
             "free_shipping": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900031",
+      "name": "Tênis de Corrida Nike Revolution 7 Masculino Preto",
+      "family_name": "Nike Revolution 7",
+      "domain_id": "MLB-SNEAKERS",
+      "category_id": "MLB23332",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900031",
+      "short_description": {
+        "content": "Tênis de corrida de entrada, com entressola de espuma e cabedal em mesh, para corridas curtas e uso diário."
+      },
+      "main_features": [
+        {
+          "text": "Entressola de espuma macia"
+        },
+        {
+          "text": "Cabedal em mesh respirável"
+        },
+        {
+          "text": "Solado de borracha com padrão waffle"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Nike"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Revolution 7"
+        },
+        {
+          "name": "Gênero",
+          "value_name": "Masculino"
+        },
+        {
+          "name": "Uso recomendado",
+          "value_name": "Corrida"
+        },
+        {
+          "name": "Categoria",
+          "value_name": "Rodagem de entrada"
+        },
+        {
+          "name": "Tipo de pisada",
+          "value_name": "Neutra"
+        },
+        {
+          "name": "Tecnologia de amortecimento",
+          "value_name": "Espuma EVA"
+        },
+        {
+          "name": "Drop",
+          "value_name": "10 mm"
+        },
+        {
+          "name": "Peso",
+          "value_name": "275 g"
+        },
+        {
+          "name": "Material do cabedal",
+          "value_name": "Mesh"
+        },
+        {
+          "name": "Material do solado",
+          "value_name": "Borracha"
+        },
+        {
+          "name": "Placa",
+          "value_name": "Não"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000091",
+          "seller_id": 70021,
+          "price": 299.99,
+          "original_price": 399.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1101
+        },
+        {
+          "item_id": "MLB5100000092",
+          "seller_id": 70022,
+          "price": 319.9,
+          "original_price": 399.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900032",
+      "name": "Tênis de Corrida Olympikus Corre 3 Masculino Azul",
+      "family_name": "Olympikus Corre 3",
+      "domain_id": "MLB-SNEAKERS",
+      "category_id": "MLB23332",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900032",
+      "short_description": {
+        "content": "Tênis de corrida nacional para rodagem e treinos de ritmo, leve e com espuma de alto retorno."
+      },
+      "main_features": [
+        {
+          "text": "Espuma Eleva Pro"
+        },
+        {
+          "text": "Cabedal Oxitec 2.0 sem costuras"
+        },
+        {
+          "text": "Solado de borracha Gripper"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Olympikus"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Corre 3"
+        },
+        {
+          "name": "Gênero",
+          "value_name": "Masculino"
+        },
+        {
+          "name": "Uso recomendado",
+          "value_name": "Corrida"
+        },
+        {
+          "name": "Categoria",
+          "value_name": "Rodagem diária"
+        },
+        {
+          "name": "Tipo de pisada",
+          "value_name": "Neutra"
+        },
+        {
+          "name": "Tecnologia de amortecimento",
+          "value_name": "Eleva Pro (EVA modificado)"
+        },
+        {
+          "name": "Drop",
+          "value_name": "8 mm"
+        },
+        {
+          "name": "Peso",
+          "value_name": "237 g"
+        },
+        {
+          "name": "Material do cabedal",
+          "value_name": "Mesh"
+        },
+        {
+          "name": "Material do solado",
+          "value_name": "Borracha Gripper"
+        },
+        {
+          "name": "Placa",
+          "value_name": "Não"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000101",
+          "seller_id": 70023,
+          "price": 399.9,
+          "original_price": 499.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1102
+        },
+        {
+          "item_id": "MLB5100000102",
+          "seller_id": 70022,
+          "price": 429.0,
+          "original_price": 499.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900033",
+      "name": "Tênis de Corrida Asics Gel-Nimbus 26 Masculino Preto",
+      "family_name": "Asics Gel-Nimbus 26",
+      "domain_id": "MLB-SNEAKERS",
+      "category_id": "MLB23332",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900033",
+      "short_description": {
+        "content": "Tênis de corrida premium de amortecimento máximo para longas distâncias, com espuma FF Blast+ Eco e PureGEL."
+      },
+      "main_features": [
+        {
+          "text": "Espuma FF Blast+ Eco"
+        },
+        {
+          "text": "PureGEL no calcanhar"
+        },
+        {
+          "text": "Cabedal em knit"
+        },
+        {
+          "text": "Solado Hybrid AsicsGrip"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Asics"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Gel-Nimbus 26"
+        },
+        {
+          "name": "Gênero",
+          "value_name": "Masculino"
+        },
+        {
+          "name": "Uso recomendado",
+          "value_name": "Corrida"
+        },
+        {
+          "name": "Categoria",
+          "value_name": "Amortecimento máximo"
+        },
+        {
+          "name": "Tipo de pisada",
+          "value_name": "Neutra"
+        },
+        {
+          "name": "Tecnologia de amortecimento",
+          "value_name": "FF Blast+ Eco e PureGEL"
+        },
+        {
+          "name": "Drop",
+          "value_name": "8 mm"
+        },
+        {
+          "name": "Altura da entressola (calcanhar)",
+          "value_name": "41,5 mm"
+        },
+        {
+          "name": "Peso",
+          "value_name": "305 g"
+        },
+        {
+          "name": "Material do cabedal",
+          "value_name": "Knit"
+        },
+        {
+          "name": "Material do solado",
+          "value_name": "Borracha AsicsGrip"
+        },
+        {
+          "name": "Placa",
+          "value_name": "Não"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000111",
+          "seller_id": 70024,
+          "price": 899.9,
+          "original_price": 1299.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1103
+        },
+        {
+          "item_id": "MLB5100000112",
+          "seller_id": 70025,
+          "price": 949.0,
+          "original_price": 1299.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        },
+        {
+          "item_id": "MLB5100000113",
+          "seller_id": 70022,
+          "price": 999.9,
+          "original_price": null,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900034",
+      "name": "Tênis de Corrida Mizuno Wave Rider 27 Masculino Azul",
+      "family_name": "Mizuno Wave Rider 27",
+      "domain_id": "MLB-SNEAKERS",
+      "category_id": "MLB23332",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900034",
+      "short_description": {
+        "content": "Tênis de rodagem neutro tradicional, firme e estável, com placa Wave e espuma Enerzy."
+      },
+      "main_features": [
+        {
+          "text": "Placa Mizuno Wave"
+        },
+        {
+          "text": "Espuma Mizuno Enerzy"
+        },
+        {
+          "text": "Cabedal em mesh engenheirado"
+        },
+        {
+          "text": "Borracha X10 no solado"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Mizuno"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Wave Rider 27"
+        },
+        {
+          "name": "Gênero",
+          "value_name": "Masculino"
+        },
+        {
+          "name": "Uso recomendado",
+          "value_name": "Corrida"
+        },
+        {
+          "name": "Categoria",
+          "value_name": "Rodagem diária"
+        },
+        {
+          "name": "Tipo de pisada",
+          "value_name": "Neutra"
+        },
+        {
+          "name": "Tecnologia de amortecimento",
+          "value_name": "Mizuno Enerzy e placa Wave"
+        },
+        {
+          "name": "Drop",
+          "value_name": "12 mm"
+        },
+        {
+          "name": "Peso",
+          "value_name": "280 g"
+        },
+        {
+          "name": "Material do cabedal",
+          "value_name": "Mesh engenheirado"
+        },
+        {
+          "name": "Material do solado",
+          "value_name": "Borracha de carbono X10"
+        },
+        {
+          "name": "Placa",
+          "value_name": "Wave (TPU)"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000121",
+          "seller_id": 70026,
+          "price": 699.9,
+          "original_price": 999.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1104
+        },
+        {
+          "item_id": "MLB5100000122",
+          "seller_id": 70025,
+          "price": 739.0,
+          "original_price": 999.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900035",
+      "name": "Tênis de Corrida Asics Gel-Kayano 30 Masculino Cinza",
+      "family_name": "Asics Gel-Kayano 30",
+      "domain_id": "MLB-SNEAKERS",
+      "category_id": "MLB23332",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900035",
+      "short_description": {
+        "content": "Tênis de estabilidade premium para pisada pronada, com 4D Guidance System e amortecimento alto."
+      },
+      "main_features": [
+        {
+          "text": "4D Guidance System"
+        },
+        {
+          "text": "Espuma FF Blast+ Eco"
+        },
+        {
+          "text": "PureGEL no calcanhar"
+        },
+        {
+          "text": "Base larga"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Asics"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Gel-Kayano 30"
+        },
+        {
+          "name": "Gênero",
+          "value_name": "Masculino"
+        },
+        {
+          "name": "Uso recomendado",
+          "value_name": "Corrida"
+        },
+        {
+          "name": "Categoria",
+          "value_name": "Estabilidade"
+        },
+        {
+          "name": "Tipo de pisada",
+          "value_name": "Pronada"
+        },
+        {
+          "name": "Tecnologia de amortecimento",
+          "value_name": "FF Blast+ Eco e PureGEL"
+        },
+        {
+          "name": "Drop",
+          "value_name": "10 mm"
+        },
+        {
+          "name": "Altura da entressola (calcanhar)",
+          "value_name": "40 mm"
+        },
+        {
+          "name": "Peso",
+          "value_name": "303 g"
+        },
+        {
+          "name": "Material do cabedal",
+          "value_name": "Mesh engenheirado"
+        },
+        {
+          "name": "Material do solado",
+          "value_name": "Borracha AsicsGrip"
+        },
+        {
+          "name": "Placa",
+          "value_name": "Não"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000131",
+          "seller_id": 70024,
+          "price": 999.9,
+          "original_price": 1399.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1103
+        },
+        {
+          "item_id": "MLB5100000132",
+          "seller_id": 70027,
+          "price": 1049.0,
+          "original_price": 1399.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "MLB900036",
+      "name": "Tênis Casual Adidas Grand Court 2.0 Masculino Branco",
+      "family_name": "Adidas Grand Court 2.0",
+      "domain_id": "MLB-SNEAKERS",
+      "category_id": "MLB23332",
+      "status": "active",
+      "permalink": "https://www.mercadolivre.com.br/p/MLB900036",
+      "short_description": {
+        "content": "Tênis casual inspirado nos modelos de quadra, com cabedal sintético e palmilha Cloudfoam."
+      },
+      "main_features": [
+        {
+          "text": "Palmilha Cloudfoam Comfort"
+        },
+        {
+          "text": "Cabedal em couro sintético"
+        },
+        {
+          "text": "Solado cupsole de borracha"
+        }
+      ],
+      "attributes": [
+        {
+          "name": "Marca",
+          "value_name": "Adidas"
+        },
+        {
+          "name": "Modelo",
+          "value_name": "Grand Court 2.0"
+        },
+        {
+          "name": "Gênero",
+          "value_name": "Masculino"
+        },
+        {
+          "name": "Uso recomendado",
+          "value_name": "Casual"
+        },
+        {
+          "name": "Categoria",
+          "value_name": "Lifestyle"
+        },
+        {
+          "name": "Tecnologia de amortecimento",
+          "value_name": "Palmilha Cloudfoam"
+        },
+        {
+          "name": "Peso",
+          "value_name": "370 g"
+        },
+        {
+          "name": "Material do cabedal",
+          "value_name": "Couro sintético"
+        },
+        {
+          "name": "Material do solado",
+          "value_name": "Borracha"
+        },
+        {
+          "name": "Placa",
+          "value_name": "Não"
+        }
+      ],
+      "items": [
+        {
+          "item_id": "MLB5100000141",
+          "seller_id": 70028,
+          "price": 279.99,
+          "original_price": 349.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia de fabrica: 90 dias",
+          "shipping": {
+            "free_shipping": true
+          },
+          "official_store_id": 1105
+        },
+        {
+          "item_id": "MLB5100000142",
+          "seller_id": 70022,
+          "price": 289.9,
+          "original_price": 349.99,
+          "currency_id": "BRL",
+          "condition": "new",
+          "warranty": "Garantia do vendedor: 90 dias",
+          "shipping": {
+            "free_shipping": true
           }
         }
       ]

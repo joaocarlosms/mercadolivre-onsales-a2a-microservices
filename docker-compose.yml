@@ -1,0 +1,23 @@
+# Infra local. Por enquanto so o PostgreSQL com pgvector usado pelo RAG do insights-agent.
+#   docker compose up -d
+services:
+  pgvector:
+    image: pgvector/pgvector:pg17
+    container_name: promo-pgvector
+    environment:
+      POSTGRES_DB: ${PGVECTOR_DB:-promo_rag}
+      POSTGRES_USER: ${PGVECTOR_USER:-promo}
+      POSTGRES_PASSWORD: ${PGVECTOR_PASSWORD:-promo}
+    ports:
+      # 5433 no host para nao brigar com um PostgreSQL local na 5432
+      - "127.0.0.1:${PGVECTOR_PORT:-5433}:5432"
+    volumes:
+      - pgvector-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgvector-data:

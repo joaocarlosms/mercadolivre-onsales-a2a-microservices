@@ -52,6 +52,9 @@ export GEMINI_API_KEY=...
 export ML_ACCESS_TOKEN=...
 export A2A_SHARED_TOKEN=$(openssl rand -hex 32)   # mesmo valor para agentes e orquestrador
 
+# 0) banco vetorial do RAG de tenis (PostgreSQL + pgvector), usado pelo insights-agent
+docker compose up -d
+
 # 1) o servidor MCP precisa estar no ar antes dos agentes
 java -jar mercadolivre-mcp-server/target/mercadolivre-mcp-server-1.0-SNAPSHOT.jar &
 
@@ -84,11 +87,36 @@ curl -s localhost:10001/.well-known/agent-card.json
 |---|---|---|
 | `GEMINI_MODEL` | `gemini-3.6-flash` | orquestrador e agentes |
 | `ML_MOCK` | `false` | servidor MCP: `true` responde com um catálogo fictício (`mock/catalog.json`), sem chamar o Mercado Livre nem exigir `ML_ACCESS_TOKEN` |
+| `GEMINI_EMBEDDING_MODEL` | `gemini-embedding-001` | insights-agent (embeddings do RAG de tênis) |
+| `PGVECTOR_HOST`, `PGVECTOR_PORT`, `PGVECTOR_DB`, `PGVECTOR_USER`, `PGVECTOR_PASSWORD` | `localhost`, `5433`, `promo_rag`, `promo`, `promo` | insights-agent e `docker-compose.yml` (banco vetorial do RAG) |
 | `ML_MCP_URL` | `http://localhost:8090` | agentes |
 | `AGENT_PUBLIC_URL` | `http://localhost:<porta>` | agentes (URL publicada no Agent Card) |
 | `PRICE_AGENT_URL`, `TRENDS_AGENT_URL`, `INSIGHTS_AGENT_URL` | `http://localhost:1000x` | orquestrador |
 
 Para trocar de marketplace (ex.: Argentina), mude `mercadolivre.site-id` no servidor MCP.
+
+## RAG de tênis (insights-agent)
+
+O agente de análise de produto é especialista em tênis. Os guias ficam em
+`insights-agent/src/main/resources/knowledge/tenis/*.md` (tipos e usos, pisada e geometria,
+amortecimento, materiais, numeração, tecnologias por marca, durabilidade, autenticidade e critérios
+de comparação). Cada seção `## ` vira um trecho, e o embedding de cada um (Gemini, 1536 dimensões)
+fica no PostgreSQL com pgvector, na tabela `vector_store`, com índice HNSW e distância de cosseno.
+
+O agente consulta o guia pela tool local `consultarGuiaDeTenis` quando o produto analisado é um
+tênis, e usa os trechos para interpretar a ficha técnica; os dados do produto continuam vindo das
+tools do Mercado Livre.
+
+O banco sobe com `docker compose up -d` (imagem `pgvector/pgvector:pg17`, porta 5433 no host) e
+precisa estar no ar antes do insights-agent, que cria a extensão e a tabela na primeira subida.
+
+A sincronização é incremental: cada trecho tem id estável e guarda o hash do próprio texto. Na
+subida, só os trechos novos ou alterados são enviados ao modelo de embedding, e os que saíram dos
+guias são apagados; reiniciar sem mudanças não gasta cota. Para ampliar o conhecimento, edite ou
+acrescente arquivos `.md` nessa pasta e recompile o módulo.
+
+A coluna `embedding` é `vector(1536)`. Para mudar a dimensão, ajuste os dois `dimensions` do
+`application.yml` e recrie a tabela (`drop table vector_store`).
 
 ## Segurança
 

@@ -12,6 +12,11 @@ agent:
 spring:
   application:
     name: insights-agent
+  datasource:
+    url: jdbc:postgresql://${PGVECTOR_HOST:localhost}:${PGVECTOR_PORT:5433}/${PGVECTOR_DB:promo_rag}
+    # os padroes sao os do docker-compose.yml, so para desenvolvimento local
+    username: ${PGVECTOR_USER:promo}
+    password: ${PGVECTOR_PASSWORD:promo}
   ai:
     google:
       genai:
@@ -20,6 +25,24 @@ spring:
         chat:
           model: ${GEMINI_MODEL:gemini-3.6-flash}
           max-output-tokens: 8192
+        # Embeddings do RAG de tenis (mesma chave do chat)
+        embedding:
+          api-key: ${GEMINI_API_KEY}
+          text:
+            model: ${GEMINI_EMBEDDING_MODEL:gemini-embedding-001}
+            # precisa ser igual a spring.ai.vectorstore.pgvector.dimensions
+            dimensions: 1536
+    # Banco vetorial do RAG de tenis: PostgreSQL com pgvector (docker compose up -d)
+    vectorstore:
+      pgvector:
+        # cria a extensao vector e a tabela na primeira subida
+        initialize-schema: true
+        schema-name: public
+        table-name: vector_store
+        # tamanho da coluna vector. Mudar exige recriar a tabela.
+        dimensions: 1536
+        index-type: hnsw
+        distance-type: cosine-distance
     a2a:
       server:
         enabled: true
@@ -45,3 +68,8 @@ a2a:
       timeout:
         # agentes com LLM + varias chamadas de tools passam facil dos 30s padrao
         seconds: 180
+
+insights:
+  rag:
+    # Quantos trechos do guia cada consulta devolve ao modelo
+    top-k: 4
